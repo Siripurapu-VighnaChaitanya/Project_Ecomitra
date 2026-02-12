@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "title": "Wireless Noise Cancelling Headphones",
+        "price": 299.99,
+        "category": "Electronics",
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80",
+        "rating": 4.8,
+        "reviews": 128
+    },
+    {
+        "id": 2,
+        "title": "Smart Watch Series 7",
+        "price": 399.00,
+        "category": "Electronics",
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80",
+        "rating": 4.6,
+        "reviews": 85
+    },
+    {
+        "id": 3,
+        "title": "Premium Leather Backpack",
+        "price": 129.50,
+        "category": "Fashion",
+        "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80",
+        "rating": 4.5,
+        "reviews": 42
+    },
+    {
+        "id": 4,
+        "title": "Organic Green Tea Set",
+        "price": 24.99,
+        "category": "Groceries",
+        "image": "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=500&q=80",
+        "rating": 4.9,
+        "reviews": 210
+    },
+    {
+        "id": 5,
+        "title": "Minimalist Desk Lamp",
+        "price": 45.00,
+        "category": "Home Appliances",
+        "image": "https://images.unsplash.com/photo-1507473888900-52e1ad146957?w=500&q=80",
+        "rating": 4.3,
+        "reviews": 67
+    },
+    {
+        "id": 6,
+        "title": "Ergonomic Office Chair",
+        "price": 189.99,
+        "category": "Home Appliances",
+        "image": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=500&q=80",
+        "rating": 4.7,
+        "reviews": 156
+    },
+    {
+        "id": 7,
+        "title": "Running Shoes - Speed Pro",
+        "price": 89.95,
+        "category": "Fashion",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80",
+        "rating": 4.4,
+        "reviews": 203
+    },
+    {
+        "id": 8,
+        "title": "4K Action Camera",
+        "price": 149.00,
+        "category": "Electronics",
+        "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&q=80",
+        "rating": 4.5,
+        "reviews": 94
+    },
+    {
+        "id": 9,
+        "title": "Ceramic Plant Pot",
+        "price": 18.50,
+        "category": "Home Appliances",
+        "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=500&q=80",
+        "rating": 4.2,
+        "reviews": 34
+    },
+    {
+        "id": 10,
+        "title": "Designer Sunglasses",
+        "price": 110.00,
+        "category": "Accessories",
+        "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&q=80",
+        "rating": 4.6,
+        "reviews": 78
+    },
+    {
+        "id": 11,
+        "title": "Bluetooth Portable Speaker",
+        "price": 55.00,
+        "category": "Electronics",
+        "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&q=80",
+        "rating": 4.4,
+        "reviews": 112
+    },
+    {
+        "id": 12,
+        "title": "Cotton Graphic T-Shirt",
+        "price": 22.00,
+        "category": "Fashion",
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80",
+        "rating": 4.3,
+        "reviews": 145
+    },
+    {
+        "id": 13,
+        "title": "Mechanical Keyboard",
+        "price": 119.99,
+        "category": "Electronics",
+        "image": "https://images.unsplash.com/photo-1587829741301-37945d830307?w=500&q=80",
+        "rating": 4.9,
+        "reviews": 312
+    },
+    {
+        "id": 14,
+        "title": "Denim Jacket",
+        "price": 65.00,
+        "category": "Fashion",
+        "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=500&q=80",
+        "rating": 4.5,
+        "reviews": 88
+    },
+    {
+        "id": 15,
+        "title": "Yoga Mat",
+        "price": 35.00,
+        "category": "Accessories",
+        "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&q=80",
+        "rating": 4.7,
+        "reviews": 150
+    },
+    {
+        "id": 16,
+        "title": "Cold Brew Coffee Maker",
+        "price": 32.50,
+        "category": "Home Appliances",
+        "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=80",
+        "rating": 4.6,
+        "reviews": 210
+    },
+    {
+        "id": 17,
+        "title": "Travel Duffel Bag",
+        "price": 49.99,
+        "category": "Accessories",
+        "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80",
+        "rating": 4.4,
+        "reviews": 65
+    },
+    {
+        "id": 18,
+        "title": "Wireless Earbuds",
+        "price": 69.99,
+        "category": "Electronics",
+        "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&q=80",
+        "rating": 4.3,
+        "reviews": 180
+    },
+    {
+        "id": 19,
+        "title": "Avocado Oil",
+        "price": 15.99,
+        "category": "Groceries",
+        "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&q=80",
+        "rating": 4.8,
+        "reviews": 45
+    },
+    {
+        "id": 20,
+        "title": "Potted Succulent",
+        "price": 12.00,
+        "category": "Home Appliances",
+        "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=500&q=80",
+        "rating": 4.7,
+        "reviews": 92
+    }
+]
